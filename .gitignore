@@ -1,0 +1,4 @@
+results/
+__pycache__/
+*.pyc
+upload-to-github.cmd
